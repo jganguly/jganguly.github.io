@@ -6,7 +6,7 @@ Even then, Narendra did not simply surrender. For years he questioned, argued wi
 
 India remains a land of gurus, several of whom command remarkably large and devoted followings.
 
-Many of them teach particular forms of breathing and meditation. While these practices draw upon India's ancient yogic heritage and are part of a collective tradition, they are sometimes repackaged, given distinctive names and developed into individual brands. One cannot help recalling the controversy surrounding attempts to patent turmeric (haldi). There is, of course, a distinction between developing a particular formulation of an established practice and claiming ownership over the underlying tradition.
+Many of them teach particular forms of breathing and meditation. While these practices draw upon India's ancient yogic heritage and are part of a collective tradition, they are sometimes repackaged, given distinctive names and developed into individual brands.
 
 In what follows, I consider two questions. The first is what a guru is, why we seek one, and how we might judge one. The second is how today's gurus relate to the knowledge that modern science has given us. The two, I shall suggest, are more closely connected than they first appear.
 
@@ -45,7 +45,25 @@ How, then, do some contemporary gurus attract such enormous followings?
 
 Part of the explanation lies in human psychology, charismatic leadership, effective institution-building and sophisticated communication. The deeper reason, however, is that gurus address needs that conventional institutions leave unmet. Modern education, science and professional life are well equipped to explain how things work; they are far less equipped to answer the personal questions that trouble us: Why am I unhappy despite being successful? What is the purpose of my life? How should I face uncertainty, suffering and death?
 
-**A professor offers knowledge; a guru is often sought for solace. As long as there is suffering in the world, and there always will be, men and women will turn to spiritual teachers for comfort, meaning and belonging. That comfort can be genuine and valuable. Yet faith can also foster the hope that one's difficulties will simply dissolve, when in reality illness, loss, ageing and death remain the common lot of every human being, the gurus themselves included.**
+**A professor offers knowledge; a guru is often sought for solace.**
+
+### क्रमविकासः (Kramavikāsa): From Ashram to Franchise
+
+Why does the demand never fade? Because human suffering is a renewable resource. Like the fusion furnace at the heart of the Sun, it will not run out of fuel on any timescale that concerns us. Anxiety, insecurity, ambition, jealousy, loneliness, fear of death and the eternal search for meaning keep generating an inexhaustible demand for solace. And where there is perpetual demand, there will invariably be someone willing to supply it.
+
+Enter the Guru.
+
+The proposition is disarmingly simple: you have problems; the Guru has answers. You are unhappy; the Guru has a technique. You are confused; the Guru has a philosophy. You seek salvation; the Guru has a course. And if none of these works, perhaps you need a more advanced course.
+
+There is, of course, nothing particularly new about this. Krishna, after all, delivered the entire Bhagavad Gita to a single student, on a battlefield, free of charge. The contemporary versions have merely added better packaging, professional marketing, international distribution and, needless to say, a considerably more sophisticated digital presence. Occasionally the packaging extends to the contents: ancient, collectively owned practices acquire proprietary names, which brings to mind the controversy over attempts to patent turmeric (haldi). To be fair, developing a particular formulation of an established practice is quite different from claiming ownership of the tradition itself.
+
+And then comes the final stage of *kramavikāsa*: the franchise model. The founder establishes the brand, develops the product, trains the instructors, certifies the franchisees and expands into new markets. The franchisee attracts customers, conducts programmes and recruits more followers. Before long, the spiritual enterprise has acquired the geographical reach and operational efficiency of a KFC or McDonald's.
+
+The only difference is that while McDonald's sells burgers and KFC sells chicken, the spiritual franchise sells peace of mind, liberation and, occasionally, enlightenment. The product may be intangible, but the business model is remarkably tangible.
+
+Perhaps the greatest irony is that the one thing a genuine spiritual journey should liberate us from, dependency, can become the very thing that sustains the enterprise.
+
+None of this is to deny that the comfort gurus offer can be genuine and valuable. Yet faith can also foster the hope that one's difficulties will simply dissolve, when in reality illness, loss, ageing and death remain the common lot of every human being, the gurus themselves included.
 
 Ramana Maharshi, among the most revered sages of modern India, died of cancer in 1950. When grieving devotees pleaded with him to heal himself, he declined, asking them, in effect, where they imagined he could go. He did not promise to escape illness; he showed how to meet it.
 
